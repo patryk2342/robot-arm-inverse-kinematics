@@ -1,3 +1,4 @@
+//jednostki w mm
 float aktualne_pos_X = 0;
 float aktualne_pos_Y = 0;
 float aktualne_pos_Z = 0;
@@ -16,6 +17,45 @@ const float docelowe_X = 10;
 const float docelowe_Y = 10;
 const float docelowe_Z = 3;
 
+void sterowanie_XYZ_joystickiem (int joystick_X, int joystick_Y, int joystick_Z, int &osX, int &osY, int &osZ) {
+  int ruch_szybko = 3; // zmiana w osiach o 3mm
+  int ruch_wolno = 1; // zmiana w osiach o 1mm
+  int tryb_dzialania = 1;
+  int przesuniecie = (tryb_dzialania == 1) ? ruch_szybko : ruch_wolno;
+    // joystick X
+  if (joystick_X < 1600) {
+    osX = -przesuniecie;
+  }
+  else if (joystick_X > 2100) {
+    osX = przesuniecie;
+  }
+  else {
+    osX = 0;
+  }
+  // joystick Y
+  if (joystick_Y < 1600) {
+    osY = -przesuniecie;
+  }
+  else if (joystick_Y > 2100) {
+    osY = przesuniecie;
+  }
+  else {
+    osY = 0;
+  }
+  // joystick Z
+  if (joystick_Z <1600) {
+    osZ = -przesuniecie;
+  }
+  else if (joystick_Z > 2100) {
+    osZ = przesuniecie;
+  }
+  else {
+    osZ = 0;
+  }
+}
+float ruch_os_XYZ () {
+
+} 
 
 bool sprawdzanie_zasiengu (float docelowe_X,float docelowe_Y,float margines_bledu) {
   //obliczanie limitu min i max ramienia
@@ -71,7 +111,7 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-[  
+{ 
   // sprawdzanie_zasiengu (5,5,margines_bledu);
   // sprawdzanie_zasiengu (50,50,margines_bledu);
   // sprawdzanie_zasiengu (1,1,margines_bledu);
@@ -84,8 +124,8 @@ void loop() {
   // Serial.println(kat_lokiec);
 
   // delay(3000);
-]
-  
+}
+
 
 
 
