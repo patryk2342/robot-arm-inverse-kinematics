@@ -71,17 +71,25 @@ void setup() {
 
 void loop() {
   // put your main code here, to run repeatedly:
-  sprawdzanie_zasiengu (5,5,margines_bledu);
-  sprawdzanie_zasiengu (50,50,margines_bledu);
-  sprawdzanie_zasiengu (1,1,margines_bledu);
-  sprawdzanie_zasiengu (8,8,margines_bledu);
-  delay(3000);
-  float kat_bark;
-  float kat_lokiec;
-  wyznaczanie_x_y(7,3,margines_bledu,kat_bark,kat_lokiec);
-  Serial.println(kat_bark);
-  Serial.println(kat_lokiec);
+[  
+  // sprawdzanie_zasiengu (5,5,margines_bledu);
+  // sprawdzanie_zasiengu (50,50,margines_bledu);
+  // sprawdzanie_zasiengu (1,1,margines_bledu);
+  // sprawdzanie_zasiengu (8,8,margines_bledu);
+  // delay(3000);
+  // float kat_bark;
+  // float kat_lokiec;
+  // wyznaczanie_x_y(7,3,margines_bledu,kat_bark,kat_lokiec);
+  // Serial.println(kat_bark);
+  // Serial.println(kat_lokiec);
 
-  delay(3000);
+  // delay(3000);
+]
+  
+
+
+
+
+
 
 }
